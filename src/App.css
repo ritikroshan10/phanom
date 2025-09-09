@@ -1,0 +1,19 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.main-layout {
+  display: flex;
+  flex: 1;
+}
+
+.content-area {
+  margin-top: 72px;
+  margin-left: 240px;
+  flex: 1;
+  padding: 20px;
+  min-height: calc(100vh - 72px);
+  background: #f9f9f9;
+}

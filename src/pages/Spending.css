@@ -1,0 +1,179 @@
+.spending-page {
+    padding: 20px;
+}
+
+.page-heading {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 30px;
+    line-height: 42px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    margin-bottom: 14px;
+    margin-top: 0px;
+}
+
+.spending-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    margin-top: 0px;
+}
+
+/* ------------------------------------------------- */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.search-input {
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 240px;
+}
+
+.sort-box {
+    position: relative;
+}
+
+.sort-selected {
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #6F6F6F;
+}
+
+.icon {
+    font-size: 12px;
+}
+
+.sort-options {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 180px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.sort-option {
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.sort-option:hover {
+    background: #f2f2f2;
+}
+
+.spending-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.spending-table th,
+.spending-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.spending-table th {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #6F6F6F;
+    background: transparent;
+}
+
+.spending-table td {
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+
+/* Status Pills */
+.status {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.progress {
+    background-color: #ede9fe;
+    color: #7c3aed;
+}
+
+.pending {
+    background-color: #fff7e6;
+    color: #e6a800;
+}
+
+.in-review {
+    background-color: #fde8ff;
+    color: #e42ecf;
+}
+
+.cancelled {
+    background-color: #ffe5e5;
+    color: #ff4d4f;
+}
+
+.completed {
+    background-color: #e6f6ea;
+    color: #52c41a;
+}
+
+/* ---------search icons----------------- */
+.search-input-wrapper {
+  position: relative;
+  width: 240px;
+}
+
+.search-input {
+  padding-left: 36px; /* create space for icon */
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #999;
+  font-size: 14px;
+}

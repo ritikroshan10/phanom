@@ -1,0 +1,99 @@
+/* .navbar {
+  width: 1280px;
+  margin: auto;
+  height: 72px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 36px;
+} */
+.navbar {
+  width: 100%;
+  max-width: 1280px;
+  margin: auto;
+  height: 72px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 36px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+}
+
+.navbar-logo {
+  height: 48px;
+  width: 148px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+}
+
+.navbar-links li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+}
+
+.navbar-links li:hover {
+  color: #6c63ff;
+}
+
+.dropdown-icon {
+  font-size: 10px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.hire-btn {
+  background: linear-gradient(92.32deg, #459CE1 1.53%, #D11AE7 96.97%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 117%;
+  letter-spacing: 4%;
+}
+
+.hire-btn:hover {
+  opacity: 0.9;
+}
+
+.user-icon {
+  font-size: 22px;
+  color: #333;
+  cursor: pointer;
+}
+.user-icon:hover{
+  color: #6c63ff;
+}

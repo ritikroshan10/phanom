@@ -1,0 +1,147 @@
+.supports {
+    padding: 20px;
+}
+
+.supports-heading {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 42px;
+    text-transform: capitalize;
+    padding-top: 0px;
+    margin-top: 0px;
+}
+
+.support-box {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.support-box-title {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 30px;
+    text-transform: capitalize;
+    margin-bottom: 12px;
+    margin-top: 8px;
+}
+
+.support-box-desc {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #6F6F6F;
+    margin-top: 4px;
+    margin-bottom: 8px;
+}
+/* --------------------------------------------- */
+.support-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.form-row-support {
+    display: flex;
+    gap: 24px;
+}
+
+.form-group-support {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+label {
+ font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+margin-bottom: 5px;
+}
+
+label span {
+    color: red;
+    margin-left: 4px;
+}
+
+.form-group-support input[type="text"],
+.form-group-support textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* ----------------------------------- */
+
+.form-buttons {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.cancel-btn {
+    padding: 8px 16px;
+   border: 1px solid #8F8F8F;
+    background: white;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0px 0px 5px 0px #00000040;
+}
+
+.cancel-btn:hover {
+    background: #f2f2f2;
+}
+/* ---------------------------------------- */
+.send-btn {
+    padding: 8px 16px;
+    background: linear-gradient(to right, #7b2ff7, #f107a3);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.send-btn:hover {
+    opacity: 0.9;
+}
+/* -------------------------------------file------------------------- */
+.supports-upload-wrapper{
+    width: 50%;
+}
+.supports-upload-input {
+  position: relative;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #888;
+  background: #fff;
+  cursor: pointer;
+}
+
+.supports-upload-input input[type="file"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.supports-upload-icon {
+  width: 18px;
+  height: 18px;
+}

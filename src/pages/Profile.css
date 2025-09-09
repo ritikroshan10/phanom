@@ -1,0 +1,295 @@
+.profile-container {
+  background: #F5F7F9;
+  padding: 20px;
+}
+
+/* Top Header */
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.profile-header h2 {
+  font-weight: 500;
+  font-size: 30px;
+  margin: 0px;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-outline {
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0px 0px 5px 0px #3d3d3d40;
+  border: 1px solid #8F8F8F;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: #f0f0f0;
+}
+
+/* --------------------------------------- */
+/* Info Section */
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 0px;
+  border-radius: 8px;
+}
+
+.profile-image img {
+  width: 224px;
+  height: 224px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-details {
+  flex: 1;
+}
+
+/* --------------------------------------- */
+/* Gradient Verified Badge */
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 17.58px;
+  background: linear-gradient(90deg, #4899E1 0%, #984EE8 37.14%, #D019E4 74.29%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cyber-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.profile-name-section h3 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 17.58px;
+  line-height: 25.3px;
+  letter-spacing: 0.5%;
+  margin: 0px;
+}
+
+.username {
+  font-size: 14px;
+  font-weight: 400;
+  color: gray;
+}
+
+.role {
+  color: #695FCE;
+  font-size: 14px;
+  margin: 0px;
+}
+
+.profile-meta p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  margin: 4px 0;
+  color: #333;
+}
+
+.profile-meta a {
+  color: #000;
+  text-decoration: none;
+}
+
+.profile-meta a:hover {
+  text-decoration: underline;
+}
+
+/* About Section */
+.profile-about {
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.profile-about h4 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 23.58px;
+  line-height: 30.32px;
+  letter-spacing: 0.5%;
+  margin: 0px;
+}
+
+.profile-about p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* -------------------------------------------------------------- */
+
+.reviews-section h3 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 23.58px;
+  line-height: 30.32px;
+  letter-spacing: 0.5%;
+}
+
+.review-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid #e5e7eb;
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #DADBDD;
+  padding-bottom: 8px;
+}
+
+.review-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.review-user-info h4 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16.99px;
+  line-height: 20.1px;
+  letter-spacing: 0.5%;
+  margin: 0;
+}
+
+.review-user-info p {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  line-height: 20.1px;
+  letter-spacing: 0.5%;
+  margin: 0;
+}
+
+.review-rating {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.star {
+  color: #000;
+  font-size: 14px;
+  margin-right: 2px;
+}
+
+.rating-number {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6F6F6F;
+  margin-left: 4px;
+}
+
+.dot {
+  margin: 0 6px;
+  color: #D9D9D9;
+}
+
+.time {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 24.58px;
+  letter-spacing: 0.5%;
+  color: #6F6F6F;
+}
+
+.review-feedback {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 27px;
+  letter-spacing: 0%;
+}
+
+.see-more {
+  color: #000;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.review-meta {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 12px;
+}
+
+.review-duration {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 17.58px;
+  line-height: 25.3px;
+  letter-spacing: 0.5%;
+}
+
+.review-meta p {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.review-helpful {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 16px;
+}
+
+
+.review-helpful svg {
+  color: #6b7280;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.see-more-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0px 0px 5px 0px #3d3d3d40;
+  border: 1px solid #8F8F8F;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.see-more-btn:hover {
+  background-color: #f3f4f6;
+}

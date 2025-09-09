@@ -1,0 +1,144 @@
+.message-page {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left Side */
+.conversation-list {
+  width: 300px;
+  border-right: 1px solid #eee;
+  padding: 10px;
+  background: #fff;
+}
+
+.conversation-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.conversation-item:hover,
+.conversation-item.active {
+  background: #f5f5f5;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: #ccc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Right Side */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fafafa;
+}
+
+.placeholder {
+  margin: auto;
+  text-align: center;
+}
+
+.placeholder img {
+  max-width: 250px;
+}
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.chat-header {
+  padding: 15px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.chat-body {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+  max-width: 60%;
+}
+
+.message.left {
+  background: #f0f0f0;
+  align-self: flex-start;
+}
+
+.message.right {
+  background: #d1e7ff;
+  align-self: flex-end;
+}
+
+.proposal-box {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.proposal-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.decline {
+  border: 1px solid #aaa;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.accept {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: linear-gradient(to right, #6a5af9, #b44cff);
+  color: white;
+  cursor: pointer;
+}
+
+.chat-input {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #eee;
+  background: #fff;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.chat-input button {
+  margin-left: 10px;
+  padding: 10px 15px;
+  border: none;
+  background: #6a5af9;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
